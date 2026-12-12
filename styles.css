@@ -13,7 +13,7 @@
   --element-gap: 22px;
   --font-main: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   --max-width: 1200px;
-  --header-height: 124px;
+  --header-height: 120px;
 }
 
 *,
@@ -135,10 +135,10 @@ main > section {
 .header__container {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 7px 12px 9px;
+  padding: 14px 12px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 14px;
 }
 
 .header__top {
@@ -1354,7 +1354,7 @@ main > section {
 /* Responsive */
 @media (max-width: 1024px) {
   :root {
-    --header-height: 116px;
+    --header-height: 120px;
   }
 
   .header__top {

@@ -16,27 +16,30 @@
   <header class="header" id="top">
     <div class="header__container">
       <div class="header__top">
-        <a href="../index.html#top" class="header__logo">
-          <picture>
-            <source type="image/webp" srcset="../logo-w400.webp 400w, ../logo-w800.webp 800w" sizes="(max-width: 768px) 1px, 258px">
-            <img src="../logo-w800.png" srcset="../logo-w400.png 400w, ../logo-w800.png 800w" sizes="(max-width: 768px) 1px, 258px" alt="Фото на документы Могилёв" class="header__logo-img" decoding="async">
-          </picture>
-        </a>
+        <div class="header__brand">
+          <a href="../index.html#top" class="header__logo" aria-label="ФотоЭкспресс — на главную">
+            <picture>
+              <source type="image/webp" srcset="../logo-icon.webp">
+              <img src="../logo-icon.png" width="170" height="87" alt="" class="header__logo-img" decoding="async">
+            </picture>
+          </a>
+          <div class="header__brand-text">
+            <a href="../index.html#top" class="header__name">ФотоЭкспресс</a>
+            <a href="https://yandex.by/maps/-/CXHTvGjz" target="_blank" rel="noopener" class="header__address">г. Могилёв, ул. Первомайская, 42</a>
+          </div>
+        </div>
 
         <div class="header__info">
-          <a href="https://yandex.by/maps/-/CPBl58iA" target="_blank" rel="noopener" class="header__address">г. Могилёв, пр-т Мира 20</a>
           <div class="header__schedule">
             <span class="header__schedule-label">Будни</span>
-            <span>9:00 - 19:00</span>
+            <span>9:00 – 19:00</span>
           </div>
           <div class="header__schedule">
             <span class="header__schedule-label">Выходные</span>
-            <span>10:00 - 16:00</span>
+            <span>10:00 – 16:00</span>
           </div>
           <div class="header__phones">
-            <a href="tel:+375296333944" class="header__phone header__phone--bold">+375 29 633 39 44</a>
-            <a href="tel:+375447392136" class="header__phone">+375 44 739 21 36</a>
-            <a href="tel:+375222775478" class="header__phone">+375 22 277 54 78</a>
+            <a href="tel:+375222775478" class="header__phone header__phone--bold">+375 22 277 54 78</a>
           </div>
         </div>
 
@@ -73,9 +76,7 @@
         </ul>
         <div class="nav__mobile-contacts">
           <div class="nav__mobile-phones">
-            <a href="tel:+375296333944" class="nav__mobile-phone nav__mobile-phone--bold">+375 29 633 39 44</a>
-            <a href="tel:+375447392136" class="nav__mobile-phone">+375 44 739 21 36</a>
-            <a href="tel:+375222775478" class="nav__mobile-phone">+375 22 277 54 78</a>
+            <a href="tel:+375222775478" class="nav__mobile-phone nav__mobile-phone--bold">+375 22 277 54 78</a>
           </div>
         </div>
       </nav>
@@ -228,8 +229,10 @@
     <div class="container">
       <div class="footer__content">
         <div class="footer__contacts">
-          <p class="footer__address">пр-т Мира 20, Могилёв</p>
+          <p class="footer__address">Могилёв, ул. Первомайская, 42</p>
+          <a href="tel:+375222775478" class="footer__phone">+375 22 277 54 78</a>
           <a href="tel:+375296333944" class="footer__phone">+375 29 633 39 44</a>
+          <a href="tel:+375447392136" class="footer__phone">+375 44 739 21 36</a>
         </div>
         <nav class="footer__nav">
           <details class="footer-services" id="footer-services-menu">

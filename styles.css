@@ -1361,7 +1361,7 @@ main > section {
 }
 
 .hero__price-main {
-  font-size: 19px;
+  font-size: 22px;
   font-weight: 600;
   color: var(--color-text);
   margin-bottom: 6px;
@@ -1374,7 +1374,7 @@ main > section {
 
 .hero__price-text {
   color: var(--color-text-secondary);
-  font-size: 15px;
+  font-size: 18px;
   line-height: 1.5;
 }
 
@@ -1764,7 +1764,7 @@ main > section {
 
   .hero__lead {
     order: 3;
-    font-size: 15px;
+    font-size: 18px;
   }
 
   .hero__features {
@@ -1776,7 +1776,7 @@ main > section {
   }
 
   .hero__img {
-    max-height: max(170px, min(340px, calc(100svh - var(--header-height) - 470px)));
+    max-height: max(150px, min(320px, calc(100svh - var(--header-height) - 560px)));
   }
 
   .hero__feature {
@@ -1830,12 +1830,12 @@ main > section {
   }
 
   .hero__price-main {
-    font-size: 16px;
+    font-size: 19px;
     margin-bottom: 4px;
   }
 
   .hero__price-text {
-    font-size: 13px;
+    font-size: 17px;
   }
 
   .contacts__map-buttons .button {

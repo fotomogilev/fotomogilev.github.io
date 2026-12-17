@@ -1351,6 +1351,174 @@ main > section {
   scroll-margin-top: calc(var(--header-height) + 20px);
 }
 
+/* Hero price plate */
+.hero__price {
+  border: 1px solid rgba(95, 59, 219, 0.25);
+  background: rgba(95, 59, 219, 0.05);
+  border-radius: 14px;
+  padding: 14px 18px;
+  max-width: 64ch;
+}
+
+.hero__price-main {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 6px;
+}
+
+.hero__price-main strong {
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.hero__price-text {
+  color: var(--color-text-secondary);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Expert block */
+.expert .info-block__text + .info-block__text {
+  margin-top: 12px;
+}
+
+.expert__title {
+  font-size: clamp(24px, 3vw, 34px);
+}
+
+.expert__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.expert__item {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-primary);
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.expert__item-title {
+  font-size: 19px;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.expert__item-text {
+  color: var(--color-text-secondary);
+}
+
+/* Price lists */
+.services-lite__price {
+  color: var(--color-text);
+  font-size: 18px;
+}
+
+.services-lite__price strong {
+  color: var(--color-primary);
+  font-size: 22px;
+}
+
+.services-lite__price-note {
+  color: var(--color-text-secondary);
+  font-size: 15px;
+}
+
+.services-lite__included,
+.services-lite__note {
+  background: #f6f4fe;
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: var(--color-text);
+}
+
+.price-list {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.price-list--tiers {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.price-list__item {
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #fcfdff;
+}
+
+.price-list__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.price-list__title {
+  font-size: 17px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 !important;
+}
+
+.price-list__label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.price-list__price {
+  flex-shrink: 0;
+  color: var(--color-primary);
+  font-weight: 800;
+  font-size: 18px;
+  white-space: nowrap;
+}
+
+.services-lite__content .price-list__text {
+  margin: 0;
+  font-size: 15px;
+}
+
+/* Contacts directions */
+.contacts__directions {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.contacts__direction-title {
+  font-size: 18px;
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+
+.contacts__direction p {
+  color: var(--color-text-secondary);
+}
+
+.contacts__map-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+/* FAQ heading wrapper */
+.accordion__heading {
+  font: inherit;
+  margin: 0;
+}
+
 /* Responsive */
 @media (max-width: 1024px) {
   :root {
@@ -1373,7 +1541,8 @@ main > section {
     order: initial;
   }
 
-  .process__grid {
+  .process__grid,
+  .expert__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -1595,7 +1764,7 @@ main > section {
 
   .hero__lead {
     order: 3;
-    font-size: 17px;
+    font-size: 15px;
   }
 
   .hero__features {
@@ -1607,7 +1776,7 @@ main > section {
   }
 
   .hero__img {
-    max-height: min(420px, calc(100svh - var(--header-height) - 245px));
+    max-height: max(170px, min(340px, calc(100svh - var(--header-height) - 470px)));
   }
 
   .hero__feature {
@@ -1648,6 +1817,29 @@ main > section {
 
   .contacts__photos {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .expert__grid,
+  .price-list--tiers {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__price {
+    order: 4;
+    padding: 10px 14px;
+  }
+
+  .hero__price-main {
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+
+  .hero__price-text {
+    font-size: 13px;
+  }
+
+  .contacts__map-buttons .button {
+    width: 100%;
   }
 }
 

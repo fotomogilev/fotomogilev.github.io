@@ -283,10 +283,101 @@
     });
   }
 
+  function initTierGalleries() {
+    var galleries = document.querySelectorAll('[data-tier-gallery]');
+    galleries.forEach(function(gallery) {
+      var viewport = gallery.querySelector('[data-tier-viewport]');
+      var track = gallery.querySelector('[data-tier-track]');
+      var prevBtn = gallery.querySelector('[data-tier-prev]');
+      var nextBtn = gallery.querySelector('[data-tier-next]');
+      var switchBtn = gallery.querySelector('[data-tier-switch]');
+      var counter = gallery.querySelector('[data-tier-counter]');
+      var dots = gallery.querySelectorAll('[data-tier-dot]');
+      if (!viewport || !track) return;
+
+      var slides = track.querySelectorAll('.tier-gallery__slide');
+      var total = slides.length;
+      if (total < 2) return;
+
+      var current = 0;
+      var justSwiped = false;
+      var startX = 0;
+      var startY = 0;
+      var touchActive = false;
+
+      function goTo(nextIndex) {
+        current = ((nextIndex % total) + total) % total;
+        track.style.transform = 'translate3d(' + (-current * 100) + '%, 0, 0)';
+        dots.forEach(function(dot, idx) {
+          var isActive = idx === current;
+          dot.classList.toggle('is-active', isActive);
+          dot.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+        if (counter) {
+          counter.textContent = String(current + 1);
+        }
+      }
+
+      viewport.addEventListener('click', function() {
+        if (justSwiped) return;
+        goTo(current + 1);
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function(e) {
+          e.stopPropagation();
+          goTo(current - 1);
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function(e) {
+          e.stopPropagation();
+          goTo(current + 1);
+        });
+      }
+
+      if (switchBtn) {
+        switchBtn.addEventListener('click', function() {
+          goTo(current + 1);
+        });
+      }
+
+      dots.forEach(function(dot) {
+        dot.addEventListener('click', function() {
+          var targetIndex = parseInt(dot.getAttribute('data-tier-dot'), 10) || 0;
+          goTo(targetIndex);
+        });
+      });
+
+      viewport.addEventListener('touchstart', function(e) {
+        if (!e.touches || e.touches.length !== 1) return;
+        touchActive = true;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+      }, { passive: true });
+
+      viewport.addEventListener('touchend', function(e) {
+        if (!touchActive || !e.changedTouches || e.changedTouches.length !== 1) return;
+        touchActive = false;
+        var dx = e.changedTouches[0].clientX - startX;
+        var dy = e.changedTouches[0].clientY - startY;
+        if (Math.abs(dx) > 35 && Math.abs(dx) > Math.abs(dy)) {
+          justSwiped = true;
+          goTo(dx < 0 ? current + 1 : current - 1);
+          setTimeout(function() {
+            justSwiped = false;
+          }, 300);
+        }
+      }, { passive: true });
+    });
+  }
+
   function init() {
     initBurger();
     initServicesMenus();
     initProudPhotos();
+    initTierGalleries();
     initReviewsCarousel();
     initAccordion();
     initSmoothScroll();

@@ -19,12 +19,12 @@
     "@type": "LocalBusiness",
     "@id": "https://fotomogilev.by/#business",
     "name": "ФотоЭкспресс",
-    "description": "Фото на документы за 10–15 минут, комплект — 20 BYN. Реставрация фотографий от 20 до 120 BYN, печать фото.",
+    "description": "Фото на документы за 10–15 минут, комплект — 20 BYN. Реставрация фотографий от 20 до 65 BYN, печать фото.",
     "url": "https://fotomogilev.by/",
     "image": "https://fotomogilev.by/banner-w1240.png",
     "logo": "https://fotomogilev.by/logo-w800.png",
     "telephone": "+375 22 277 54 78",
-    "priceRange": "20–120 BYN",
+    "priceRange": "20–65 BYN",
     "currenciesAccepted": "BYN",
     "foundingDate": "2005",
     "address": {
@@ -58,7 +58,7 @@
       {"@type": "Offer", "name": "Фото на документы (комплект)", "price": "20", "priceCurrency": "BYN"},
       {"@type": "Offer", "name": "Отправка электронного файла на e-mail", "price": "5", "priceCurrency": "BYN"},
       {"@type": "Offer", "name": "Подстановка делового костюма или формы", "price": "10", "priceCurrency": "BYN"},
-      {"@type": "Offer", "name": "Реставрация фотографии", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "20", "maxPrice": "120", "priceCurrency": "BYN"}}
+      {"@type": "Offer", "name": "Реставрация фотографии", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "20", "maxPrice": "65", "priceCurrency": "BYN"}}
     ]
   }
   </script>
@@ -66,7 +66,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap&subset=cyrillic,latin" rel="stylesheet">
   <link rel="icon" type="image/png" href="faviphoto.png">
-  <link rel="stylesheet" href="styles.min.css?v=20261224a">
+  <link rel="stylesheet" href="styles.min.css?v=20261224c">
   <script src="analytics.js" async></script>
 </head>
 <body>
@@ -364,6 +364,39 @@
 
             <div class="price-list price-list--tiers">
               <div class="price-list__item">
+                <div class="tier-gallery" data-tier-gallery>
+                  <div class="tier-gallery__stage">
+                    <div class="tier-gallery__viewport" data-tier-viewport>
+                      <div class="tier-gallery__track" data-tier-track>
+                        <div class="tier-gallery__slide">
+                          <picture>
+                            <source type="image/webp" srcset="services/restoration/cat1-1-w560.webp 560w, services/restoration/cat1-1-w1040.webp 1040w" sizes="(max-width: 768px) 100vw, 480px">
+                            <img src="services/restoration/cat1-1-w1040.jpg" srcset="services/restoration/cat1-1-w560.jpg 560w, services/restoration/cat1-1-w1040.jpg 1040w" sizes="(max-width: 768px) 100vw, 480px" width="1040" height="680" alt="1-я категория реставрации: удаление царапин и пожелтения с чёрно-белого портрета женщины, до и после" loading="lazy" decoding="async" draggable="false">
+                          </picture>
+                        </div>
+                        <div class="tier-gallery__slide">
+                          <picture>
+                            <source type="image/webp" srcset="services/restoration/cat1-2-w560.webp 560w, services/restoration/cat1-2-w1040.webp 1040w" sizes="(max-width: 768px) 100vw, 480px">
+                            <img src="services/restoration/cat1-2-w1040.jpg" srcset="services/restoration/cat1-2-w560.jpg 560w, services/restoration/cat1-2-w1040.jpg 1040w" sizes="(max-width: 768px) 100vw, 480px" width="1040" height="680" alt="1-я категория реставрации: удаление печати и пыли с цветного портрета женщины на голубом фоне, до и после" loading="lazy" decoding="async" draggable="false">
+                          </picture>
+                        </div>
+                      </div>
+                    </div>
+                    <button type="button" class="tier-gallery__nav tier-gallery__nav--prev" data-tier-prev aria-label="Предыдущий пример">‹</button>
+                    <button type="button" class="tier-gallery__nav tier-gallery__nav--next" data-tier-next aria-label="Следующий пример">›</button>
+                  </div>
+                  <div class="tier-gallery__labels" aria-hidden="true">
+                    <span>До</span>
+                    <span>После</span>
+                  </div>
+                  <div class="tier-gallery__footer">
+                    <div class="tier-gallery__dots" aria-label="Переключение примеров">
+                      <button type="button" class="tier-gallery__dot is-active" data-tier-dot="0" aria-label="Пример 1" aria-pressed="true"></button>
+                      <button type="button" class="tier-gallery__dot" data-tier-dot="1" aria-label="Пример 2" aria-pressed="false"></button>
+                    </div>
+                    <button type="button" class="tier-gallery__switch" data-tier-switch>Пример <span data-tier-counter>1</span> из 2 →</button>
+                  </div>
+                </div>
                 <div class="price-list__head">
                   <p class="price-list__title">1-я категория — базовое восстановление</p>
                   <span class="price-list__price">20 BYN</span>
@@ -371,23 +404,122 @@
                 <p class="price-list__text">Сканирование, удаление пыли, единичных царапин и потёртостей, коррекция яркости и контраста, восстановление выцветших участков.</p>
               </div>
               <div class="price-list__item">
+                <div class="tier-gallery" data-tier-gallery>
+                  <div class="tier-gallery__stage">
+                    <div class="tier-gallery__viewport" data-tier-viewport>
+                      <div class="tier-gallery__track" data-tier-track>
+                        <div class="tier-gallery__slide">
+                          <picture>
+                            <source type="image/webp" srcset="services/restoration/cat2-1-w560.webp 560w, services/restoration/cat2-1-w1040.webp 1040w" sizes="(max-width: 768px) 100vw, 480px">
+                            <img src="services/restoration/cat2-1-w1040.jpg" srcset="services/restoration/cat2-1-w560.jpg 560w, services/restoration/cat2-1-w1040.jpg 1040w" sizes="(max-width: 768px) 100vw, 480px" width="1040" height="680" alt="2-я категория реставрации: повышение резкости портрета пожилого мужчины и замена фона и одежды, до и после" loading="lazy" decoding="async" draggable="false">
+                          </picture>
+                        </div>
+                        <div class="tier-gallery__slide">
+                          <picture>
+                            <source type="image/webp" srcset="services/restoration/cat2-2-w560.webp 560w, services/restoration/cat2-2-w1040.webp 1040w" sizes="(max-width: 768px) 100vw, 480px">
+                            <img src="services/restoration/cat2-2-w1040.jpg" srcset="services/restoration/cat2-2-w560.jpg 560w, services/restoration/cat2-2-w1040.jpg 1040w" sizes="(max-width: 768px) 100vw, 480px" width="1040" height="680" alt="2-я категория реставрации: восстановление портрета мужчины из скана паспорта с удалением текста и выравниванием тона, до и после" loading="lazy" decoding="async" draggable="false">
+                          </picture>
+                        </div>
+                      </div>
+                    </div>
+                    <button type="button" class="tier-gallery__nav tier-gallery__nav--prev" data-tier-prev aria-label="Предыдущий пример">‹</button>
+                    <button type="button" class="tier-gallery__nav tier-gallery__nav--next" data-tier-next aria-label="Следующий пример">›</button>
+                  </div>
+                  <div class="tier-gallery__labels" aria-hidden="true">
+                    <span>До</span>
+                    <span>После</span>
+                  </div>
+                  <div class="tier-gallery__footer">
+                    <div class="tier-gallery__dots" aria-label="Переключение примеров">
+                      <button type="button" class="tier-gallery__dot is-active" data-tier-dot="0" aria-label="Пример 1" aria-pressed="true"></button>
+                      <button type="button" class="tier-gallery__dot" data-tier-dot="1" aria-label="Пример 2" aria-pressed="false"></button>
+                    </div>
+                    <button type="button" class="tier-gallery__switch" data-tier-switch>Пример <span data-tier-counter>1</span> из 2 →</button>
+                  </div>
+                </div>
                 <div class="price-list__head">
                   <p class="price-list__title">2-я категория — восстановление средней сложности</p>
-                  <span class="price-list__price">40 BYN</span>
+                  <span class="price-list__price">35 BYN</span>
                 </div>
                 <p class="price-list__text">Устранение заметных заломов, трещин и пятен, которые не затрагивают основные черты лица. Улучшение резкости и выравнивание тональности снимка.</p>
               </div>
               <div class="price-list__item">
+                <div class="tier-gallery" data-tier-gallery>
+                  <div class="tier-gallery__stage">
+                    <div class="tier-gallery__viewport" data-tier-viewport>
+                      <div class="tier-gallery__track" data-tier-track>
+                        <div class="tier-gallery__slide">
+                          <picture>
+                            <source type="image/webp" srcset="services/restoration/cat3-1-w560.webp 560w, services/restoration/cat3-1-w1040.webp 1040w" sizes="(max-width: 768px) 100vw, 480px">
+                            <img src="services/restoration/cat3-1-w1040.jpg" srcset="services/restoration/cat3-1-w560.jpg 560w, services/restoration/cat3-1-w1040.jpg 1040w" sizes="(max-width: 768px) 100vw, 480px" width="1040" height="680" alt="3-я категория реставрации: устранение глубоких заломов и трещин на лице девушки, до и после" loading="lazy" decoding="async" draggable="false">
+                          </picture>
+                        </div>
+                        <div class="tier-gallery__slide">
+                          <picture>
+                            <source type="image/webp" srcset="services/restoration/cat3-2-w560.webp 560w, services/restoration/cat3-2-w1040.webp 1040w" sizes="(max-width: 768px) 100vw, 480px">
+                            <img src="services/restoration/cat3-2-w1040.jpg" srcset="services/restoration/cat3-2-w560.jpg 560w, services/restoration/cat3-2-w1040.jpg 1040w" sizes="(max-width: 768px) 100vw, 480px" width="1040" height="680" alt="3-я категория реставрации: восстановление и колоризация портрета молодого мужчины в форме со знаками отличия, до и после" loading="lazy" decoding="async" draggable="false">
+                          </picture>
+                        </div>
+                      </div>
+                    </div>
+                    <button type="button" class="tier-gallery__nav tier-gallery__nav--prev" data-tier-prev aria-label="Предыдущий пример">‹</button>
+                    <button type="button" class="tier-gallery__nav tier-gallery__nav--next" data-tier-next aria-label="Следующий пример">›</button>
+                  </div>
+                  <div class="tier-gallery__labels" aria-hidden="true">
+                    <span>До</span>
+                    <span>После</span>
+                  </div>
+                  <div class="tier-gallery__footer">
+                    <div class="tier-gallery__dots" aria-label="Переключение примеров">
+                      <button type="button" class="tier-gallery__dot is-active" data-tier-dot="0" aria-label="Пример 1" aria-pressed="true"></button>
+                      <button type="button" class="tier-gallery__dot" data-tier-dot="1" aria-label="Пример 2" aria-pressed="false"></button>
+                    </div>
+                    <button type="button" class="tier-gallery__switch" data-tier-switch>Пример <span data-tier-counter>1</span> из 2 →</button>
+                  </div>
+                </div>
                 <div class="price-list__head">
                   <p class="price-list__title">3-я категория — сложная реставрация</p>
-                  <span class="price-list__price">80 BYN</span>
+                  <span class="price-list__price">50 BYN</span>
                 </div>
                 <p class="price-list__text">Ретушь трещин и повреждений на лице и одежде, восстановление мелких утраченных фрагментов. При необходимости — выравнивание или замена фона.</p>
               </div>
               <div class="price-list__item">
+                <div class="tier-gallery" data-tier-gallery>
+                  <div class="tier-gallery__stage">
+                    <div class="tier-gallery__viewport" data-tier-viewport>
+                      <div class="tier-gallery__track" data-tier-track>
+                        <div class="tier-gallery__slide">
+                          <picture>
+                            <source type="image/webp" srcset="services/restoration/cat4-1-w560.webp 560w, services/restoration/cat4-1-w1040.webp 1040w" sizes="(max-width: 768px) 100vw, 480px">
+                            <img src="services/restoration/cat4-1-w1040.jpg" srcset="services/restoration/cat4-1-w560.jpg 560w, services/restoration/cat4-1-w1040.jpg 1040w" sizes="(max-width: 768px) 100vw, 480px" width="1040" height="680" alt="4-я категория реставрации: реконструкция разорванной фотографии 1949 года женщины с косой, до и после" loading="lazy" decoding="async" draggable="false">
+                          </picture>
+                        </div>
+                        <div class="tier-gallery__slide">
+                          <picture>
+                            <source type="image/webp" srcset="services/restoration/cat4-2-w560.webp 560w, services/restoration/cat4-2-w1040.webp 1040w" sizes="(max-width: 768px) 100vw, 480px">
+                            <img src="services/restoration/cat4-2-w1040.jpg" srcset="services/restoration/cat4-2-w560.jpg 560w, services/restoration/cat4-2-w1040.jpg 1040w" sizes="(max-width: 768px) 100vw, 480px" width="1040" height="680" alt="4-я категория реставрации: восстановление сильно потрескавшегося портрета женщины с печатью и колоризация, до и после" loading="lazy" decoding="async" draggable="false">
+                          </picture>
+                        </div>
+                      </div>
+                    </div>
+                    <button type="button" class="tier-gallery__nav tier-gallery__nav--prev" data-tier-prev aria-label="Предыдущий пример">‹</button>
+                    <button type="button" class="tier-gallery__nav tier-gallery__nav--next" data-tier-next aria-label="Следующий пример">›</button>
+                  </div>
+                  <div class="tier-gallery__labels" aria-hidden="true">
+                    <span>До</span>
+                    <span>После</span>
+                  </div>
+                  <div class="tier-gallery__footer">
+                    <div class="tier-gallery__dots" aria-label="Переключение примеров">
+                      <button type="button" class="tier-gallery__dot is-active" data-tier-dot="0" aria-label="Пример 1" aria-pressed="true"></button>
+                      <button type="button" class="tier-gallery__dot" data-tier-dot="1" aria-label="Пример 2" aria-pressed="false"></button>
+                    </div>
+                    <button type="button" class="tier-gallery__switch" data-tier-switch>Пример <span data-tier-counter>1</span> из 2 →</button>
+                  </div>
+                </div>
                 <div class="price-list__head">
                   <p class="price-list__title">4-я категория — художественная реконструкция</p>
-                  <span class="price-list__price">120 BYN</span>
+                  <span class="price-list__price">65 BYN</span>
                 </div>
                 <p class="price-list__text">Восстановление сильно повреждённых и разорванных снимков с крупными утратами, детальная прорисовка черт лица и колоризация чёрно-белых фото.</p>
               </div>
@@ -902,6 +1034,6 @@
   </div>
 
   <script src="form.min.js" defer></script>
-  <script src="script.min.js" defer></script>
+  <script src="script.min.js?v=20261224b" defer></script>
 </body>
 </html>

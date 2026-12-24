@@ -1343,8 +1343,7 @@ main > section {
 #service-restoration-damaged,
 #service-restoration-merge,
 #service-restoration-color,
-#service-print,
-#service-home {
+#service-print {
   scroll-margin-top: calc(var(--header-height) + 20px);
 }
 

@@ -1337,6 +1337,7 @@ main > section {
   font-size: 14px;
 }
 
+#light-story,
 #service-documents,
 #service-restoration,
 #service-restoration-damaged,
@@ -1392,6 +1393,66 @@ main > section {
 .contacts__address p:first-child {
   color: var(--color-text);
   font-weight: 600;
+}
+
+/* Light story */
+.light-story__card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-card);
+  padding: clamp(24px, 4vw, 48px);
+}
+
+.light-story__title {
+  margin-bottom: 16px;
+  max-width: 26ch;
+}
+
+.light-story__lead {
+  font-size: clamp(18px, 2vw, 22px);
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--color-text);
+  max-width: 62ch;
+}
+
+.light-story__body {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(18px, 3vw, 40px);
+  margin-top: clamp(20px, 2.8vw, 30px);
+  padding-top: clamp(20px, 2.8vw, 30px);
+  border-top: 1px solid var(--color-border);
+}
+
+.light-story__text {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+.light-story__text--studio {
+  color: var(--color-text);
+}
+
+.light-story__summary {
+  margin-top: clamp(20px, 2.8vw, 30px);
+  border: 1px solid rgba(95, 59, 219, 0.22);
+  background: rgba(95, 59, 219, 0.05);
+  border-radius: 14px;
+  padding: clamp(16px, 2.2vw, 22px) clamp(18px, 2.6vw, 26px);
+}
+
+.light-story__summary-text {
+  font-size: clamp(16px, 1.5vw, 17px);
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.light-story__price {
+  color: var(--color-primary);
+  font-weight: 800;
 }
 
 /* Price lists */
@@ -1803,6 +1864,15 @@ main > section {
 
   .contacts__map-buttons .button {
     width: 100%;
+  }
+
+  .light-story__card {
+    padding: 20px 18px;
+  }
+
+  .light-story__body {
+    grid-template-columns: 1fr;
+    gap: 14px;
   }
 }
 
